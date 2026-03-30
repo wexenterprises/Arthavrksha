@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Arthavrksh | Institutional-Grade Financial Mentorship</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#4ae183",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#6bfe9c",
+                        "outline-variant": "#c8c5cd",
+                        "surface-container-high": "#e7e8e9",
+                        "inverse-surface": "#2e3132",
+                        "primary-fixed": "#e2e0fc",
+                        "on-tertiary-fixed": "#151c27",
+                        "surface-container": "#edeeef",
+                        "on-secondary-fixed-variant": "#005228",
+                        "on-tertiary-container": "#7d8493",
+                        "tertiary": "#000002",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#47464c",
+                        "tertiary-container": "#151c27",
+                        "secondary-container": "#2ECC71",
+                        "inverse-primary": "#c6c4df",
+                        "surface": "#f8f9fa",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary-container": "#1A1A2E",
+                        "surface-bright": "#f8f9fa",
+                        "background": "#f8f9fa",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-fixed-dim": "#c0c7d6",
+                        "on-surface": "#191c1d",
+                        "on-secondary-container": "#00391c",
+                        "tertiary-fixed": "#dce2f3",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-error": "#ffffff",
+                        "primary": "#00000b",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f3f4f5",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#404754",
+                        "primary-fixed-dim": "#c6c4df",
+                        "secondary": "#2ECC71",
+                        "on-secondary-fixed": "#00210c",
+                        "surface-variant": "#e1e3e4",
+                        "error-container": "#ffdad6",
+                        "outline": "#78767d",
+                        "on-primary-fixed": "#1a1a2e",
+                        "surface-tint": "#5d5c74",
+                        "on-primary-container": "#83829b",
+                        "on-primary-fixed-variant": "#45455b",
+                        "on-background": "#191c1d"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        .monolith-header { letter-spacing: -0.04em; line-height: 1.1; }
+        .body-airy { line-height: 1.6; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .grid-bg {
+            background-image: radial-gradient(circle, #1A1A2E 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-surface text-primary-container selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Disclaimer Banner -->
+<div class="bg-primary-container text-white py-3 px-8 text-[10px] md:text-xs font-bold tracking-widest text-center uppercase border-b border-white/5 relative z-[60]">
+    INVESTMENT IN SECURITIES MARKET ARE SUBJECT TO MARKET RISKS. READ ALL THE RELATED DOCUMENTS CAREFULLY BEFORE INVESTING. SEBI RA: INH000025212
+</div>
+<!-- TopNavBar -->
+<nav class="sticky top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md border-b border-primary-container/5">
+<div class="flex justify-between items-center w-full px-8 py-5 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-primary-container">Arthavrksh</div>
+<div class="hidden md:flex items-center gap-x-10">
+<a class="text-primary-container font-semibold border-b-2 border-secondary text-[11px] uppercase tracking-[0.2em]" href="#">Home</a>
+<a class="text-primary-container/60 hover:text-primary-container transition-colors duration-300 text-[11px] uppercase tracking-[0.2em]" href="#legacy">Legacy</a>
+<a class="text-primary-container/60 hover:text-primary-container transition-colors duration-300 text-[11px] uppercase tracking-[0.2em]" href="#testimonials">Results</a>
+<a class="bg-secondary text-white px-6 py-3 font-bold uppercase tracking-widest text-[11px] hover:bg-[#27ae60] transition-all active:scale-95" href="#book">Book Discovery Call</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex flex-col justify-center px-8 max-w-7xl mx-auto py-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7">
+<h1 class="monolith-header text-5xl md:text-7xl font-bold text-primary-container mb-8">
+                    Stop Following People Who've Never Traded a Real Market Cycle
+                </h1>
+<p class="body-airy text-xl text-primary-container/70 mb-12 max-w-2xl">
+                    Get institutional-grade financial mentorship from a CMT with 18+ years at Kotak, Anand Rathi &amp; Motilal Oswal — so you can stop guessing and start making process-driven decisions with your money.
+                </p>
+<div class="flex flex-col items-start gap-5">
+<a class="bg-secondary text-white px-10 py-5 text-sm font-bold uppercase tracking-[0.2em] hover:bg-[#27ae60] transition-all inline-flex items-center gap-2" href="#book">
+                        Book Your Free Discovery Call <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<p class="text-[10px] uppercase tracking-[0.2em] text-primary-container/50 font-medium">
+                        30-minute call. No pitch. We'll diagnose where you're leaking money.
+                    </p>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden border border-outline-variant/30 shadow-2xl">
+<img alt="Ravindra Rao CMT Financial Professional" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5cKdkNI-ZQOm18iCQgDwGtlRgHqfSwQ2u833Et6FqD0xPP78L8c7HDBW6B5C1bINIkoubg3fK-jbJYywZQAwDiebYJYAR5xMfhGsB7LjGRA0vA8rClv53CvU9xt02VTATyC46PDpGHZH3wvm-wC-2zXEAQqvrvf9AUcBJK5RcAeThXKuCLNI9lO0LiQt1ANS5yaXr0IritGiC51mbwK4NdBAnX_5C6cOZhMvs1Ac9ekf6AE9aCnVPYumUYJojsJ3e0XQzNrKS9Hw"/>
+</div>
+</div>
+</div>
+<!-- Social Proof Strip -->
+<div class="mt-24 py-12 border-t border-primary-container/10 grid grid-cols-2 md:grid-cols-5 gap-8 items-center">
+<div class="text-center md:text-left">
+<p class="text-[10px] uppercase tracking-[0.2em] text-primary-container/40 mb-1">Students Trained</p>
+<p class="font-bold text-xl text-primary-container">2,000+</p>
+</div>
+<div class="text-center md:text-left">
+<p class="text-[10px] uppercase tracking-[0.2em] text-primary-container/40 mb-1">Current AUM</p>
+<p class="font-bold text-xl text-primary-container">₹15 Cr+</p>
+</div>
+<div class="text-center md:text-left">
+<p class="text-[10px] uppercase tracking-[0.2em] text-primary-container/40 mb-1">Faculty Rating</p>
+<p class="font-bold text-xl text-primary-container">Highest at BSE</p>
+</div>
+<div class="text-center md:text-left">
+<p class="text-[10px] uppercase tracking-[0.2em] text-primary-container/40 mb-1">Experience</p>
+<p class="font-bold text-xl text-primary-container">18+ Years</p>
+</div>
+<div class="text-center md:text-left col-span-2 md:col-span-1">
+<p class="text-[10px] uppercase tracking-[0.2em] text-primary-container/40 mb-1">SEBI RA</p>
+<p class="font-bold text-xl text-primary-container">INH000025212</p>
+</div>
+</div>
+</section>
+<!-- Timeline Graphic Section: A Legacy of Trust -->
+<section class="py-32 px-8 border-t border-outline-variant/20 relative overflow-hidden" id="legacy">
+<div class="absolute inset-0 grid-bg"></div>
+<div class="relative z-10">
+<div class="max-w-4xl mx-auto text-center mb-24">
+<span class="text-[11px] font-bold uppercase tracking-[0.4em] text-secondary">The Journey</span>
+<h2 class="monolith-header text-4xl md:text-6xl font-bold mt-6">A Legacy of Trust</h2>
+<p class="body-airy text-primary-container/60 mt-6 text-lg">Two decades of building financial frameworks for India's leading firms.</p>
+</div>
+<div class="max-w-5xl mx-auto relative px-4">
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-primary-container/10 transform -translate-x-1/2 hidden md:block"></div>
+<div class="space-y-32">
+<!-- Motilal Oswal -->
+<div class="relative flex flex-col md:flex-row items-center justify-center group">
+<div class="md:w-1/2 text-center md:text-right md:pr-20 mb-6 md:mb-0">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-[0.3em] mb-3 block">2006 — 2012</span>
+<h3 class="text-3xl font-bold mb-4">Motilal Oswal</h3>
+<p class="text-sm text-primary-container/60 max-w-sm ml-auto leading-relaxed">Setting the foundation for technical and fundamental market research.</p>
+</div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary border-4 border-surface ring-4 ring-secondary/10 rounded-full hidden md:block"></div>
+<div class="md:w-1/2"></div>
+</div>
+<!-- Anand Rathi -->
+<div class="relative flex flex-col md:flex-row items-center justify-center">
+<div class="md:w-1/2"></div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary border-4 border-surface ring-4 ring-secondary/10 rounded-full hidden md:block"></div>
+<div class="md:w-1/2 text-center md:text-left md:pl-20 mt-6 md:mt-0">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-[0.3em] mb-3 block">2012 — 2018</span>
+<h3 class="text-3xl font-bold mb-4">Anand Rathi</h3>
+<p class="text-sm text-primary-container/60 max-w-sm leading-relaxed">Leading global commodities and currency desk for private wealth clients.</p>
+</div>
+</div>
+<!-- Kotak Securities -->
+<div class="relative flex flex-col md:flex-row items-center justify-center">
+<div class="md:w-1/2 text-center md:text-right md:pr-20 mb-6 md:mb-0">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-[0.3em] mb-3 block">2018 — 2022</span>
+<h3 class="text-3xl font-bold mb-4">Kotak Securities</h3>
+<p class="text-sm text-primary-container/60 max-w-sm ml-auto leading-relaxed">Head of Commodity Research. Spearheading institutional-grade market outlooks.</p>
+</div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary border-4 border-surface ring-4 ring-secondary/10 rounded-full hidden md:block"></div>
+<div class="md:w-1/2"></div>
+</div>
+<!-- Founded Arthavrksh -->
+<div class="relative flex flex-col md:flex-row items-center justify-center">
+<div class="md:w-1/2"></div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-8 h-8 border-2 border-secondary bg-surface rounded-full flex items-center justify-center hidden md:flex">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+</div>
+<div class="md:w-1/2 text-center md:text-left md:pl-20 mt-6 md:mt-0">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-[0.3em] mb-3 block">PRESENT</span>
+<h3 class="text-3xl font-bold mb-4">Founded Arthavrksh</h3>
+<p class="text-sm text-primary-container/60 max-w-sm leading-relaxed">Democratizing sophisticated financial planning and unbiased research.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Objection Killing Section (Asymmetric Bento) -->
+<section class="bg-primary-container py-32 px-8 relative overflow-hidden">
+<div class="absolute inset-0 grid-bg opacity-10"></div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="mb-24 text-center">
+<span class="text-[11px] font-bold uppercase tracking-[0.4em] text-secondary">Institutional Truth</span>
+<h2 class="monolith-header text-4xl md:text-6xl font-bold mt-6 text-white">What's really stopping you?</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Objection 1 -->
+<div class="bg-white/5 backdrop-blur-sm p-12 border border-white/10 flex flex-col justify-between hover:bg-white/10 transition-all duration-500">
+<div>
+<span class="text-5xl font-light text-secondary/30 mb-8 block">01</span>
+<h3 class="text-xl font-bold mb-6 text-white">"I can learn this for free from YouTube and social media."</h3>
+<p class="body-airy text-white/60 text-sm leading-relaxed">
+                            Free content gives you information. It doesn't give you the muscle to apply it when your portfolio is down 20% and your hands are shaking. Ravindra has managed institutional positions through every crisis since 2005 — that experience is what separates knowing from doing.
+                        </p>
+</div>
+</div>
+<!-- Objection 2 -->
+<div class="bg-white/5 backdrop-blur-sm p-12 border border-white/10 flex flex-col justify-between hover:bg-white/10 transition-all duration-500">
+<div>
+<span class="text-5xl font-light text-secondary/30 mb-8 block">02</span>
+<h3 class="text-xl font-bold mb-6 text-white">"I've already taken courses and nothing changed."</h3>
+<p class="body-airy text-white/60 text-sm leading-relaxed">
+                            Most courses teach theory. Arthavrksh teaches live price action through real market scenarios — the same way Ravindra taught at BSE Institute, where he scored the highest faculty rating ever. The transformation isn't more knowledge. It's behavioral change.
+                        </p>
+</div>
+</div>
+<!-- Objection 3 -->
+<div class="bg-white/5 backdrop-blur-sm p-12 border border-white/10 flex flex-col justify-between hover:bg-white/10 transition-all duration-500">
+<div>
+<span class="text-5xl font-light text-secondary/30 mb-8 block">03</span>
+<h3 class="text-xl font-bold mb-6 text-white">"How do I know this isn't another guy selling courses?"</h3>
+<p class="body-airy text-white/60 text-sm leading-relaxed">
+                            Ravindra left a senior position at Kotak Securities. He manages ₹15 Cr+ in assets. If he was a scammer, he wouldn't need to teach. He does it because he watched finfluencers destroy wealth he spent 18 years learning to protect.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof Section -->
+<section class="py-32 px-8 max-w-7xl mx-auto" id="testimonials">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-24 items-start">
+<div class="lg:col-span-5">
+<div class="sticky top-32">
+<span class="text-[11px] font-bold uppercase tracking-[0.4em] text-secondary">Verification</span>
+<h2 class="monolith-header text-4xl md:text-5xl font-bold mt-6 mb-12 text-primary-container">The proof is in the process.</h2>
+<div class="bg-primary-container text-white p-12 relative border border-white/10 shadow-2xl">
+<span class="material-symbols-outlined absolute -top-5 -left-5 text-secondary text-6xl bg-surface p-2 ring-8 ring-surface">format_quote</span>
+<p class="text-2xl font-semibold mb-8 italic leading-relaxed">"He doesn't teach subjective. He teaches what actually works in the market."</p>
+<div>
+<p class="font-bold text-lg">BSE FinX Internal Faculty Review</p>
+<p class="text-[10px] text-secondary uppercase tracking-[0.3em] mt-2 font-bold">Score: 1.0/1.0 — Highest ever recorded</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="grid grid-cols-2 gap-px bg-primary-container/10 mb-24 border border-primary-container/10">
+<div class="bg-surface p-10 flex items-center justify-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<p class="font-black text-2xl tracking-tighter text-primary-container">CMT</p>
+</div>
+<div class="bg-surface p-10 flex items-center justify-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<p class="font-black text-2xl tracking-tighter text-primary-container">CFTe</p>
+</div>
+<div class="bg-surface p-10 flex items-center justify-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<p class="font-black text-2xl tracking-tighter text-primary-container">EPATian</p>
+</div>
+<div class="bg-surface p-10 flex items-center justify-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<p class="font-black text-2xl tracking-tighter text-primary-container">SEBI RA</p>
+</div>
+<div class="bg-surface p-10 flex items-center justify-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<p class="font-black text-2xl tracking-tighter text-primary-container">AMFI MFD</p>
+</div>
+<div class="bg-surface p-10 flex items-center justify-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all text-center">
+<p class="font-black text-xl tracking-tighter text-primary-container">BSE Faculty</p>
+</div>
+</div>
+<div class="space-y-16">
+<div class="border-l-4 border-secondary pl-10 py-3 relative">
+<p class="body-airy text-xl mb-6 text-primary-container/80 font-medium">"I've been trading for 5 years but only found consistency after the 6-month mentorship. The risk management framework is life-changing."</p>
+<p class="font-bold uppercase tracking-[0.2em] text-[11px] text-secondary">A. Sharma • Professional Trader</p>
+</div>
+<div class="border-l-4 border-secondary pl-10 py-3">
+<p class="body-airy text-xl mb-6 text-primary-container/80 font-medium">"Ravindra's ability to simplify institutional price action is unmatched. My SIP portfolio is now structured for cycles, not hype."</p>
+<p class="font-bold uppercase tracking-[0.2em] text-[11px] text-secondary">Dr. R. Mehta • HNI Client</p>
+</div>
+<div class="border-l-4 border-secondary pl-10 py-3">
+<p class="body-airy text-xl mb-6 text-primary-container/80 font-medium">"The highest faculty rating is well-deserved. No fluff, no false promises. Just cold hard market mechanics."</p>
+<p class="font-bold uppercase tracking-[0.2em] text-[11px] text-secondary">S. Kapoor • EPAT Alumnus</p>
+</div>
+</div>
+<div class="mt-20 pt-10 border-t border-primary-container/10 flex flex-wrap gap-12 items-center opacity-30 grayscale">
+<span class="font-black text-2xl tracking-tighter">ET NOW</span>
+<span class="font-black text-2xl tracking-tighter">CNBC</span>
+<span class="font-black text-2xl tracking-tighter">Zee Business</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Section -->
+<section class="bg-primary-container text-white py-32 px-8 relative overflow-hidden" id="book">
+<div class="absolute inset-0 grid-bg opacity-10"></div>
+<div class="max-w-4xl mx-auto text-center mb-20 relative z-10">
+<h2 class="monolith-header text-4xl md:text-6xl font-bold mb-8">Book Your Free Discovery Call</h2>
+<p class="body-airy text-white/70 text-lg max-w-2xl mx-auto">30 minutes. No sales pitch. Just an honest conversation about your financial future and whether we are the right fit for you.</p>
+</div>
+<div class="max-w-xl mx-auto relative z-10">
+<form class="space-y-10">
+<div class="relative group">
+<label class="block text-[11px] uppercase tracking-[0.3em] font-bold mb-4 text-white/40 group-focus-within:text-secondary transition-colors">Full Name</label>
+<input class="w-full bg-transparent border-none border-b-2 border-white/10 focus:ring-0 focus:border-secondary transition-all py-4 px-0 placeholder:text-white/10 text-xl font-medium" placeholder="Enter your full name" type="text"/>
+</div>
+<div class="relative group">
+<label class="block text-[11px] uppercase tracking-[0.3em] font-bold mb-4 text-white/40 group-focus-within:text-secondary transition-colors">Phone Number</label>
+<input class="w-full bg-transparent border-none border-b-2 border-white/10 focus:ring-0 focus:border-secondary transition-all py-4 px-0 placeholder:text-white/10 text-xl font-medium" placeholder="+91 00000 00000" type="tel"/>
+</div>
+<div class="relative group">
+<label class="block text-[11px] uppercase tracking-[0.3em] font-bold mb-4 text-white/40 group-focus-within:text-secondary transition-colors">Where are you right now?</label>
+<select class="w-full bg-primary-container border-none border-b-2 border-white/10 focus:ring-0 focus:border-secondary transition-all py-4 px-0 text-xl font-medium text-white appearance-none">
+<option>Beginner (Learning the basics)</option>
+<option>Intermediate (Trading but inconsistent)</option>
+<option>Advanced (Looking for institutional edge)</option>
+<option>Wealth Management (Managing family assets)</option>
+</select>
+</div>
+<button class="w-full bg-secondary text-white py-7 font-bold uppercase tracking-[0.4em] text-sm hover:bg-[#27ae60] transition-all shadow-xl hover:shadow-secondary/20 flex items-center justify-center gap-3" type="submit">
+                    Book My Free Call <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-primary-container/10 pt-24 pb-12">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 gap-16">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-10">
+<div class="text-2xl font-bold text-primary-container tracking-tighter">Arthavrksh</div>
+<div class="flex flex-wrap gap-x-10 gap-y-5">
+<a class="text-primary-container/40 hover:text-secondary transition-colors text-[11px] uppercase tracking-[0.2em] font-bold" href="../disclaimer_artha_institutional_style/code.html">Disclaimer</a>
+<a class="text-primary-container/40 hover:text-secondary transition-colors text-[11px] uppercase tracking-[0.2em] font-bold" href="../privacy_policy_artha_institutional_style/code.html">Privacy Policy</a>
+<a class="text-primary-container/40 hover:text-secondary transition-colors text-[11px] uppercase tracking-[0.2em] font-bold" href="../terms_conditions_artha_institutional_style/code.html">Terms &amp; Conditions</a>
+<a class="text-primary-container/40 hover:text-secondary transition-colors text-[11px] uppercase tracking-[0.2em] font-bold" href="../refund_policy_artha_institutional_style/code.html">Refund Policy</a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 pt-16 border-t border-primary-container/5">
+<div class="space-y-6">
+<p class="text-[11px] uppercase tracking-[0.3em] text-primary-container/50 font-bold">Regulatory Compliance</p>
+<p class="text-sm leading-relaxed text-primary-container/60 max-w-lg">
+                    Arthavrksh is a premium financial education and advisory entity. We operate under strict SEBI compliance. All market investments carry risk. Past performance does not guarantee future results. SEBI Registration No: INH000025212.
+                </p>
+</div>
+<div class="flex flex-col md:items-end justify-center gap-8">
+<div class="flex gap-10">
+<a class="text-primary-container/50 hover:text-secondary transition-colors text-[11px] uppercase tracking-[0.3em] font-bold" href="https://www.linkedin.com/in/ravindra-rao-52aa6b1b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="text-primary-container/50 hover:text-secondary transition-colors text-[11px] uppercase tracking-[0.3em] font-bold" href="https://x.com/TrendMasterRavi" target="_blank" rel="noopener noreferrer">X</a>
+</div>
+</div>
+</div>
+<div class="pt-12 text-center md:text-left">
+<p class="text-[11px] uppercase tracking-[0.2em] text-primary-container/30 font-medium">
+                © 2024 Arthavrksh. SEBI RA: INH000025212. All rights reserved.
+            </p>
+</div>
+</div>
+</footer>
+</body></html>
